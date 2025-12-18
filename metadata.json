@@ -1,0 +1,5 @@
+{
+  "name": "CineWeave",
+  "description": "A MongoDB-powered AI video orchestrator that creates 20-second cinematic stories through parallel scene generation using Gemini Veo.",
+  "requestFramePermissions": []
+}
